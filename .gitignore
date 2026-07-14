@@ -1,0 +1,9 @@
+# Резервные копии скилла
+*.bak
+*.bak-*
+
+# ОС / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
