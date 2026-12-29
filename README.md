@@ -6,9 +6,11 @@
 
 - **7 агентов** — `analyst → researcher → planner → implementer → reviewer → qa → tech-writer`
 - **8 slash-команд** — `/idea`, `/research`, `/plan`, `/implement`, `/test`, `/local-test`, `/full-cycle` и др.
-- **Правила** (`.claude/rules/`) под ваш стек + безопасность + бизнес-контекст
+- **Правила** (`.claude/rules/`) под ваш стек + безопасность + бизнес-контекст + handoff + экономия токенов
+- **Handoff** — `docs/handoff/<ticket>.md`: память между сессиями по тикету (на чём остановились, что не сработало и почему, следующий шаг). Её читает каждый агент перед работой, после `/clear` контекст восстанавливается из неё
+- **Экономия токенов** — правило коротких выводов, чтения файлов частями, широкого поиска через субагент и `/clear` при смене задачи
 - **`.business/`** — скрытая бизнес-вики (методология «смысло-кодинга»): 7 блоков контекста, заполняется через интервью
-- **`CLAUDE.md`**, **`conventions.md`**, шаблоны PRD/tasklist, `.env.example`, `.gitignore`, `CHANGELOG.md`
+- **`CLAUDE.md`**, **`conventions.md`**, шаблоны PRD/tasklist/handoff, `.env.example`, `.gitignore`, `CHANGELOG.md`
 - **git init** + опционально приватный GitHub-репозиторий
 
 На выходе — папка, в которой сразу работают `/office-hours` и `/full-cycle`.
